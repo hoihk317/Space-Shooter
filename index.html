@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Shooter | Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header class="heading">
+      <div>
+        <p class="eyebrow">VIBE CODING • ENHANCED EDITION</p>
+        <h1>SPACE SHOOTER</h1>
+      </div>
+      <span class="badge">ARCADE / 02</span>
+    </header>
+    <section class="game-panel" aria-label="Space Shooter game">
+      <div class="game-topline">
+        <span>SCORE <strong id="score" aria-live="polite">0000</strong></span>
+        <span>HEALTH <strong id="health" aria-label="3 of 3 health">♥ ♥ ♥</strong></span>
+        <span id="status">READY</span>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="game" width="960" height="540" aria-label="Space shooter playfield"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <div class="overlay-icon" aria-hidden="true">✦</div>
+            <h2 id="overlayTitle">READY, PILOT?</h2>
+            <p id="overlayText">Blast enemy ships, dodge collisions, and protect your three hearts.</p>
+            <button id="startButton" type="button">START GAME <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="game-footer">
+        <div class="control"><kbd>←</kbd><kbd>→</kbd><span>or</span><kbd>A</kbd><kbd>D</kbd><span>MOVE</span></div>
+        <div class="control"><kbd class="space-key">SPACE</kbd><span>FIRE</span></div>
+        <button id="pauseButton" class="utility" type="button" disabled>Ⅱ PAUSE</button>
+        <button id="muteButton" class="utility" type="button" aria-pressed="false">♪ SOUND ON</button>
+        <button id="restartButton" class="utility restart" type="button">↻ RESTART</button>
+      </div>
+    </section>
+    <p class="hint">Destroy enemies for 100 points each. Avoid collisions, survive as the fleet accelerates, and press P to pause.</p>
+  </main>
+</body>
+</html>

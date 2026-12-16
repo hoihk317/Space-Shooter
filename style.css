@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font-family: system-ui, -apple-system, Segoe UI, sans-serif; }
+body { margin: 0; min-height: 100vh; color: #e9f4ff; background: radial-gradient(ellipse at 50% -20%, #1d315b 0, #0b1429 48%, #060a15 100%); display: grid; place-items: center; padding: 22px; }
+.game-shell { width: min(100%, 1030px); }
+.heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 17px; }
+.eyebrow { margin: 0 0 5px; font-size: 11px; font-weight: 800; letter-spacing: 3px; color: #70d9f9; }
+h1 { margin: 0; font-size: clamp(25px, 4vw, 39px); font-weight: 900; letter-spacing: 4px; line-height: 1.1; }
+.badge { color: #8b9ebc; border: 1px solid #334564; border-radius: 6px; padding: 9px 12px; font-size: 11px; letter-spacing: 2px; white-space: nowrap; }
+.game-panel { border: 1px solid #354968; background: #101b32; border-radius: 12px; overflow: hidden; box-shadow: 0 24px 70px #0007; }
+.game-topline { height: 38px; padding: 0 19px; display: flex; align-items: center; justify-content: space-between; color: #8ba9c8; font-size: 10px; letter-spacing: 2px; font-weight: 800; border-bottom: 1px solid #263c5c; }
+#status { color: #74f0cc; }
+.canvas-wrap { position: relative; background: #050c1b; }
+canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.overlay { position: absolute; inset: 0; display: grid; place-items: center; background: #030a19a8; padding: 14px; }
+.overlay.hidden { display: none; }
+.overlay-card { width: min(92%, 370px); text-align: center; border: 1px solid #436080; border-radius: 14px; padding: clamp(15px, 3vw, 28px); background: #0e1c35ed; box-shadow: 0 15px 55px #0009; }
+.overlay-icon { font-size: 36px; color: #62e4ff; }
+h2 { font-size: clamp(18px, 2.5vw, 25px); letter-spacing: 2px; margin: 5px 0 10px; }
+.overlay-card p { color: #aec0d8; line-height: 1.5; font-size: 13px; margin: 0 0 20px; }
+button { cursor: pointer; font: inherit; }
+#startButton { background: #5be0f6; color: #061426; border: 0; border-radius: 7px; font-size: 12px; font-weight: 900; letter-spacing: 1px; padding: 14px 24px; box-shadow: 0 4px 22px #25c5ed55; }
+#startButton:hover, #startButton:focus-visible { background: #a0f3ff; }
+#startButton span { padding-left: 14px; }
+.game-footer { display: flex; align-items: center; gap: 24px; padding: 14px 18px; flex-wrap: wrap; }
+.control { display: flex; align-items: center; gap: 6px; }
+.control span { color: #8ba1bd; font-size: 10px; font-weight: 800; letter-spacing: 1px; margin: 0 5px; }
+kbd { display: inline-flex; min-width: 27px; height: 27px; align-items: center; justify-content: center; padding: 0 6px; border: 1px solid #4c617f; border-bottom-width: 3px; border-radius: 5px; color: #d7e8ff; background: #1b2c48; font-family: inherit; font-size: 12px; font-weight: 700; }
+.space-key { min-width: 68px; font-size: 10px; letter-spacing: 1px; }
+.restart { margin-left: auto; color: #a9c1df; border: 1px solid #415572; background: transparent; border-radius: 6px; padding: 8px 12px; font-size: 11px; font-weight: 800; letter-spacing: 1px; }
+.restart:hover, .restart:focus-visible { color: #fff; border-color: #74e3fa; }
+.hint { text-align: center; color: #8ca1c0; font-size: 12px; line-height: 1.5; margin: 16px 0 0; }
+@media (max-width: 600px) { body { padding: 10px; align-items: start; } .heading { margin-top: 10px; } .badge { display: none; } .game-footer { gap: 10px; padding: 12px; } .restart { margin-left: 0; } .hint { font-size: 11px; } }
+/* Enhanced edition: HUD and additional controls */
+.game-topline { height: 46px; gap: 12px; flex-wrap: wrap; }
+.game-topline strong { color: #e5faff; font-size: 15px; letter-spacing: 1px; margin-left: 7px; }
+#health { color: #ff7797; white-space: nowrap; }
+#status { white-space: nowrap; }
+.utility { color: #a9c1df; border: 1px solid #415572; background: transparent; border-radius: 6px; padding: 8px 10px; font-size: 11px; font-weight: 800; letter-spacing: .5px; }
+.utility:hover:not(:disabled), .utility:focus-visible { color: #fff; border-color: #74e3fa; }
+.utility:disabled { opacity: .45; cursor: not-allowed; }
+.game-footer { gap: 10px; }
+.game-footer .control:nth-child(2) { margin-right: auto; }
+.restart { margin-left: 0; }
+@media (max-width: 650px) { .game-topline { padding: 0 9px; font-size: 9px; letter-spacing: .5px; } .game-topline strong { font-size: 12px; margin-left: 3px; } .game-footer .control:nth-child(2) { margin-right: 0; } }
